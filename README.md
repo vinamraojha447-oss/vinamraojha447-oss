@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Vinamra Ojha 👋
 
-<!--
-**vinamraojha447-oss/vinamraojha447-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Java Programmer | BCA Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA 3rd-year student at the **University of Lucknow**, passionate about programming, software development, and problem-solving.
+
+## 🚀 About Me
+
+- 🎓 Pursuing BCA from University of Lucknow.
+- 💻 Currently learning Java Programming.
+- 🌱 Practicing Data Structures and Algorithms.
+- 🗄️ Learning SQL and Database Management.
+- 🎯 Aspiring to become a Software Developer.
+- 🤝 Interested in building real-world projects.
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- Java
+- C
+- Python (Learning)
+
+**Database**
+- MySQL
+- SQL
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+- Android Studio
+
+**Core Concepts**
+- Object-Oriented Programming
+- Data Structures
+- Database Management Systems
+
+## 📂 My Goals
+
+- Build real-world software projects.
+- Improve problem-solving skills.
+- Solve coding challenges.
+- Contribute to open-source projects.
+- Prepare for software developer interviews.
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/vinamra-ojha-004b88328/)
+- GitHub: [My GitHub](https://github.com/vinamraojha447-oss)
+
+---
+
+⭐ Thank you for visiting my profile!
+
+*Learning every day. Coding every day. Growing every day.*
